@@ -1,6 +1,6 @@
 Reunião 24/09
 22:40 - 00:00
-Membros: Kelvin, Ignácio, Thiago, Eric, Elizabeth e Michel
+- Membros: Kelvin, Ignácio, Thiago, Eric, Elizabeth e Michel
 
 Tópicos discutidos:
 
@@ -17,7 +17,7 @@ Tópicos discutidos:
 
 Reunião 28/09
 21:00 - 22:00
-Membros: Kelvin, Ignácio, Michel, Eric, Elizabeth e Thiago
+- Membros: Kelvin, Ignácio, Michel, Eric, Elizabeth e Thiago
 
 Tópicos discutidos:
 

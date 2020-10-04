@@ -1,6 +1,6 @@
 Reunião 24/09
 22:40 - 00:00
-- Membros: Kelvin, Ignácio, Thiago, Eric, Elizabeth e Michel
+- Membros: Kelvin, Ignácio, Thiago, Eric, Maria Elizabeth e Michel
 
 Tópicos discutidos:
 
@@ -14,10 +14,9 @@ Tópicos discutidos:
 
 - Desenvolvimento de um protótipo para autômatos determinísticos
 
-
 Reunião 28/09
 21:00 - 22:00
-- Membros: Kelvin, Ignácio, Michel, Eric, Elizabeth e Thiago
+- Membros: Kelvin, Ignácio, Michel, Eric, Maria Elizabeth e Thiago
 
 Tópicos discutidos:
 
@@ -29,6 +28,23 @@ Tópicos discutidos:
 
 - Pesquisar sobre as diferenças entre autômatos de pilha, autômatos determinísticos e não determinísticos
 
+Reunião 03/10
+22:00 - 00:41
+- Membros: Kelvin, Ignácio, Michel, Eric, Maria Elizabeth e Thiago
+
+Tópicos discutidos:
+
+- Discussão dos casos de usos
+
+- Implementação dos casos de uso
+
+- Discussão sobre dados de entrada para autômatos de pilha
+
+- Funcionamento dos autômatos
+
+- Prototipação da interface para os 3 autômatos
+
+- Discussão com o Scrumaster de autômatos de pilha sobre a implementação do mesmo
 
 
 

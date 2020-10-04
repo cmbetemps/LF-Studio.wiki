@@ -44,7 +44,7 @@ Tópicos discutidos:
 
 - Prototipação da interface para os 3 autômatos
 
-- Discussão com o Scrumaster de autômatos de pilha sobre a implementação do mesmo
+- Discussão com o Scrumaster de autômatos de pilha (Yann S.) sobre a implementação do mesmo
 
 
 

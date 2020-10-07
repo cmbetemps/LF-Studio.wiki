@@ -1,4 +1,4 @@
-**SPRINT 01**
+**SPRINT 01** /n
 23/setembro a 07/outubro
 ***
 Reunião 01/outubro/2020

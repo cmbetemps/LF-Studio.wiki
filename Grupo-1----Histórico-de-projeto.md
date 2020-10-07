@@ -49,7 +49,14 @@ Tópicos discutidos:
 
 - Discussão com o Scrumaster de autômatos de pilha (Yann S.) sobre a implementação do mesmo
 
+Resultados:
 
+- Foram desenvolvidos protótipos referentes a cada um dos autômatos no site "Figma"
+         https://www.figma.com/file/hR0dEoFjY1vc68eHlcZ3H9/Engenharia-de-Software---LF-STUDIO?node-id=0%3A1
+
+- Foi desenvolvido um diagrama de casos de uso para a categoria de "Autômatos" do LF-Studio
+
+- Foi definida uma paleta de cores e um modelo do qual as interfaces desenvolvidas deveriam aderir, por conta da padronização necessária para o LF-Studio
 
 
 

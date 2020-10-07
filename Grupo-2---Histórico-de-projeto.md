@@ -1,4 +1,5 @@
 **SPRINT 01**
+23/setembro a 07/outubro
 ***
 Reunião 01/outubro/2020
 * Divisão de tarefas

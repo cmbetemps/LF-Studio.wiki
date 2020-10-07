@@ -1,5 +1,5 @@
-**SPRINT 01** /n
-23/setembro a 07/outubro
+**SPRINT 01** 
+> Período de: 23/setembro a 07/outubro
 ***
 Reunião 01/outubro/2020
 * Divisão de tarefas

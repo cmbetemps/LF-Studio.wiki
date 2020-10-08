@@ -3,8 +3,8 @@
 ***
 Reunião 01/outubro/2020
 * Divisão de tarefas
-- Casos de uso: Mateus e Marco
-- Prototipação das telas: Andrelise e Thiago
+- Casos de uso: _Mateus e Marco_
+- Prototipação das telas: _Andrelise e Thiago_
 * Descrição dos requisitos da primeira Sprint
 
 ***

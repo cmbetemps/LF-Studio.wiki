@@ -22,9 +22,9 @@
 
 > **[UC 01] – Criar uma nova Máquina de turing**
 
-> **Descrição **
+> **Descrição:**
 
->>  Esse caso de uso serve para o usuário iniciar uma nova máquina de turing.
+> Esse caso de uso serve para o usuário iniciar uma nova máquina de turing.
 
 > **Atores envolvidos:**
 > 	

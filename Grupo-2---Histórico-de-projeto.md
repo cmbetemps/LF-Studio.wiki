@@ -159,9 +159,9 @@
 
 * Criação do protótipo da tela inicial da Máquina de Turing, configuração da Máquina de Turing
 
-![Tela inicial da MT](https://drive.google.com/file/d/1yNNvJeUJXE5WhEAX66gj58y47QfAUndn/view?usp=sharing)
+![Tela inicial da MT](https://github.com/andrelisen/layoutLFStudio/blob/main/tela1.png)
 
-![Tela de configuração da MT](https://drive.google.com/file/d/1CZW6nOACEpNTjQOgvfbCBG9Ca6WfFU-C/view?usp=sharing)
+![Tela de configuração da MT](https://github.com/andrelisen/layoutLFStudio/blob/main/tela2.png)
 
 ***
 🕛 Reunião 07/outubro/2020

@@ -18,9 +18,9 @@
 ***
 * Criação dos casos de uso:
 
->** CASOS DE USO**
+> **CASOS DE USO**
 
->** [UC 01] – Criar uma nova Máquina de turing**
+> **[UC 01] – Criar uma nova Máquina de turing**
 
 > **Descrição: **
 

@@ -3,6 +3,7 @@
 ***
 Reunião 01/outubro/2020
 * Divisão de tarefas
+
 * Descrição dos requisitos da primeira Sprint
 
 ***

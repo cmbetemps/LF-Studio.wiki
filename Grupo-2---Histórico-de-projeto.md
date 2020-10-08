@@ -38,7 +38,7 @@
 > 	
 > Depois do usuário ter escolhido a opção, ele é direcionado para a próxima tela do sistema.
 
->** Fluxo de tarefas:**
+>**Fluxo de tarefas:**
 
 > _Nova máquina de Turing:_
 > 	
@@ -49,9 +49,9 @@
 
 > **[UC 02] – Carregar uma nova Máquina de turing**
 
-> **Descrição: **
+> **Descrição:**
 
-> 	Esse caso de uso serve para o usuário carregar uma nova máquina de turing.
+> Esse caso de uso serve para o usuário carregar uma nova máquina de turing.
 
 > **Atores envolvidos:**
 > 	
@@ -81,7 +81,7 @@
 
 > Na tela dois o usuário deve configurar a Máquina de Turing.
 
-> **Atores envolvidos: **
+> **Atores envolvidos:**
 
 > Usuário.
 
@@ -102,17 +102,17 @@
 > 3. O usuário clica em realizar transições .
 > 4. O caso de uso está finalizado.
 
->** [UC 04] – Configuração da Máquina de Turing através de um arquivo.**
+>**[UC 04] – Configuração da Máquina de Turing através de um arquivo.**
 
->** Descrição: **
+>**Descrição:**
 
 > O usuário irá carregar um arquivo no formato JSON, contendo as configurações de uma Máquina de Turing salva.
 
->** Atores envolvidos: **
+>**Atores envolvidos:**
 
 > Usuário.
 
->** Pré-condição:**
+>**Pré-condição:**
 > 	
 > O usuário deve ter um arquivo contendo as configurações de uma Máquina de Turing.
 
@@ -131,11 +131,11 @@
 
 > **[UC 05] – Execução da Máquina de Turing**
 
->** Descrição:** 
+>**Descrição:** 
 
 > O usuário será capaz de realizar a Máquina de Turing fornecendo a palavra. 
 
-> **Atores envolvidos: **
+> **Atores envolvidos:**
 
 >> Usuário.
 

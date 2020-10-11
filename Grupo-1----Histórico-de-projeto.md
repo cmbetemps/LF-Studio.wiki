@@ -1,6 +1,8 @@
 ### Grupo 1 - Histórico de projeto
 
 ***
+-1. - Diário Sprint 1
+
 Reunião 24/09
 22:40 - 00:00
 - Membros: Kelvin, Ignácio, Thiago, Eric, Maria Elizabeth e Michel
@@ -49,14 +51,22 @@ Tópicos discutidos:
 
 - Discussão com o Scrumaster de autômatos de pilha (Yann S.) sobre a implementação do mesmo
 
-Resultados:
+Resultados apresentados no dia 07/10 durante a aula:
 
-- Foram desenvolvidos protótipos referentes a cada um dos autômatos no site "Figma"
+- Protótipos e casos de uso
+
+Resultados da Sprint:
+
+- Foram desenvolvidos protótipos referentes a cada um dos autômatos no site "Figma" (Kelvin, Michel, Eric, Maria Elizabeth, Ignácio e Thiago)
          https://www.figma.com/file/hR0dEoFjY1vc68eHlcZ3H9/Engenharia-de-Software---LF-STUDIO?node-id=0%3A1
 
-- Foi desenvolvido um diagrama de casos de uso para a categoria de "Autômatos" do LF-Studio
+- Foi desenvolvido um diagrama de casos de uso para a categoria de "Autômatos" do LF-Studio (Thiago, Kelvin, Michel, Eric, Ignácio e Maria Elizabeth)
 
-- Foi definida uma paleta de cores e um modelo do qual as interfaces desenvolvidas deveriam aderir, por conta da padronização necessária para o LF-Studio
+- Foi definida uma paleta de cores e um modelo do qual as interfaces desenvolvidas deveriam aderir, por conta da padronização necessária para o LF-Studio (Definido na aula do dia 05/10)
 
+
+***
+
+Diário Sprint 2
 
 

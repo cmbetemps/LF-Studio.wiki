@@ -69,4 +69,6 @@ Resultados da Sprint:
 
 Diário Sprint 2
 
+Reunião 12/10
+20:00 - ?
 

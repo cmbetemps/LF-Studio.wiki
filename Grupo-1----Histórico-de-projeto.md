@@ -58,12 +58,12 @@ Resultados apresentados no dia 07/10 durante a aula:
 Resultados da Sprint:
 
 - Foram desenvolvidos protótipos referentes a cada um dos autômatos no site "Figma" (Kelvin, Michel, Eric, Maria Elizabeth, Ignácio e Thiago)
-         https://www.figma.com/file/hR0dEoFjY1vc68eHlcZ3H9/Engenharia-de-Software---LF-STUDIO?node-id=0%3A1
 
 - Foi desenvolvido um diagrama de casos de uso para a categoria de "Autômatos" do LF-Studio (Thiago, Kelvin, Michel, Eric, Ignácio e Maria Elizabeth)
 
 - Foi definida uma paleta de cores e um modelo do qual as interfaces desenvolvidas deveriam aderir, por conta da padronização necessária para o LF-Studio (Definido na aula do dia 05/10)
 
+- Os itens citados acima (Figma e Diagrama de casos de uso) podem ser acessados na branch referente ao grupo
 
 ***
 

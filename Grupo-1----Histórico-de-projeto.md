@@ -1,7 +1,7 @@
 ### Grupo 1 - Histórico de projeto
 
 ***
--1. - Diário Sprint 1
+- Diário Sprint 1
 
 Reunião 24/09
 22:40 - 00:00

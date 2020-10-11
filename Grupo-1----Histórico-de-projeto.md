@@ -53,7 +53,7 @@ Tópicos discutidos:
 
 Resultados apresentados no dia 07/10 durante a aula:
 
-- Protótipos e casos de uso
+- Protótipos e casos de uso desenvolvidos ao longo da sprint
 
 Resultados da Sprint:
 

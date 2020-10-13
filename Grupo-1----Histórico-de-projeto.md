@@ -70,5 +70,12 @@ Resultados da Sprint:
 Diário Sprint 2
 
 Reunião 12/10
-20:00 - ?
+20:00 - 00:00
+- Membros: Kelvin, Thiago, Eric, Ignácio, Michel e Maria Elizabeth
+
+Tópicos discutidos:
+
+- Foram validados os protótipos finais desenvolvidos ao longo da Sprint 1
+
+- Foi dado inicio ao desenvolvimento da tela inicial
 

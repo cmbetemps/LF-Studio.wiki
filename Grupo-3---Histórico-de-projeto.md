@@ -1,4 +1,4 @@
-# **Histórico de Projeto **
+# Histórico de Projeto 
 
 ## **Arquivo de Registros - GRUPO 3**
 

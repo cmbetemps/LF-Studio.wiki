@@ -1,0 +1,34 @@
+# **Arquivo de Registros - GRUPO 3**
+
+**02/10 -** Criação inicial da Interface (em protótipo semi-funcional) utilizando o GUIGenie
+     ** -** Início dos Estudos sobre Gramáticas Regulares.
+      **-** Início dos Estudos sobre Gramáticas Livres de Contexto.
+      **-** Início dos Estudos dos Casos uso.
+
+
+**03/10 -** Interface: Elaboração dos métodos de entrada por interface e linha de comando.
+      **-** Interface: Elaboração da interface de Gramáticas Regulares.
+      **-** Interface: Elaboração das opções de importação/exportação utilizados.
+
+**04/10 -** Interface: Elaboração (Sem ajustes) da Interface de Gramáticas Livres de Contexto.
+
+**07/10 -** Interface: Início do estudo entre a possibilidade de "Junção das Interfaces".
+
+**08/10 -** Interface: Elaboração da "Junção de Interfaces" entre GR e GLC.
+      **-** Teórico: Aprimoramento do documento dos Casos de Uso para Gramáticas Livres de Contexto.
+
+**10/10 -** Interface: Finalização da "Junção das Interfaces".
+      **-** Teórico: Aprimoramento do documento dos Casos de Uso para Gramáticas Regulares.
+
+**11/10 -** Estudo de métodos para a utilização dinâmica entre GR e GLC.
+
+**12/10 -** Finalização do Projeto da Interface (GUIGenie)
+      **-** Teórico: Elaboração final do documento dos Casos de Uso para Gramáticas Regulares.
+     ** -** Teórico: Elaboração final do documento dos Casos de Uso para Gramáticas Livres de Contexto.
+      **-** Teórico: Elaboração final do Diagrama de Casos de Uso.
+
+**13/10 -** Finalização do Projeto da Interface (GUIGenie)
+      **-** Upload de Documentos/arquivos/datas para o GitHub.
+
+
+**Última atualização:** 13/10/2020 por Itiberê Gonçalves Silva Filho - SM Sprint 02

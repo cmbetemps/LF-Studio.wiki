@@ -38,4 +38,9 @@
 ![>> GR <<](https://cdn.discordapp.com/attachments/758087446700490872/765725515323408384/GR.png)
 ![>> GLC <<](https://cdn.discordapp.com/attachments/758087446700490872/765725538152742982/GLC.png)
 
+
+**Datafiles: **
+[>> ProjetoES (Layout - GUIGenie) <<](https://discordapp.com/channels/757671130080346144/758087446700490872/765725278240112641)
+
+
 **Última atualização:** 13/10/2020 por Itiberê Gonçalves Silva Filho - SM Sprint 02

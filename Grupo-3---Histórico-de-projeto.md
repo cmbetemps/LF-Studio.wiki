@@ -2,7 +2,7 @@
 
 ## **Arquivo de Registros - GRUPO 3**
 
-**02/10 -** Criação inicial da Interface (em protótipo semi-funcional) utilizando o GUIGenie
+**02/10 -** Criação inicial da Interface (em protótipo semi-funcional) utilizando o GUIGenie.
       **-** Início dos Estudos sobre Gramáticas Regulares.
       **-** Início dos Estudos sobre Gramáticas Livres de Contexto.
       **-** Início dos Estudos dos Casos uso.

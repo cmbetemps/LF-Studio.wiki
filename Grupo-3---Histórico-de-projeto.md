@@ -32,5 +32,10 @@
 **13/10 -** Finalização do Projeto da Interface (GUIGenie)
       **-** Upload de Documentos/arquivos/datas para o GitHub.
 
+**Registros visuais:**
+
+![>> Interface: Seleção por Linha de Comando <<](https://cdn.discordapp.com/attachments/758087446700490872/765725494531326012/Linha_de_Comando.png)
+![>> GR <<](https://cdn.discordapp.com/attachments/758087446700490872/765725515323408384/GR.png)
+![>> GLC <<](https://cdn.discordapp.com/attachments/758087446700490872/765725538152742982/GLC.png)
 
 **Última atualização:** 13/10/2020 por Itiberê Gonçalves Silva Filho - SM Sprint 02

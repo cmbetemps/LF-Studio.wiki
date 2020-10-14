@@ -39,6 +39,8 @@
 * Interface: Finalização da "Junção das Interfaces".
 * Teórico: Aprimoramento do documento dos Casos de Uso para Gramáticas Regulares.
 
+***
+
 ### **11/10**
 * Estudo de métodos para a utilização dinâmica entre GR e GLC.
 

@@ -66,12 +66,43 @@
 
 ***
 
+### **15/10**
+* Teórico: Finalização do documento de casos de uso sobre ER.
+
+***
+
 ## **Registros visuais:**
 
+***
+
+* Interface por linha de comando: 
+
 ![>> Interface: Seleção por Linha de Comando <<](https://cdn.discordapp.com/attachments/758087446700490872/765725494531326012/Linha_de_Comando.png)
+
+***
+
+* Interface de Gramáticas Regulares:
+
 ![>> GR <<](https://cdn.discordapp.com/attachments/758087446700490872/765725515323408384/GR.png)
+
+***
+
+* Interface de Gramáticas Livres de Contexto:
+
 ![>> GLC <<](https://cdn.discordapp.com/attachments/758087446700490872/765725538152742982/GLC.png)
+
+***
+
+* Interface por Expressões Regulares:
+
 ![>> ER <<](https://cdn.discordapp.com/attachments/758087446700490872/766128110772944916/ER.png)
 
+***
 
-**Última atualização:** 14/10/2020 por **Itiberê Gonçalves Silva Filho** - SM Sprint 02
+* Diagrama de Casos de uso:
+
+![>> Diagrama de casos <<](https://cdn.discordapp.com/attachments/758087446700490872/766386342774571028/Diagrama_de_Casos_de_Uso.jpeg)
+
+***
+
+**Última atualização:** 15/10/2020 por **Itiberê Gonçalves Silva Filho** - SM Sprint 02

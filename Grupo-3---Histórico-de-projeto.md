@@ -39,8 +39,6 @@
 * Interface: Finalização da "Junção das Interfaces".
 * Teórico: Aprimoramento do documento dos Casos de Uso para Gramáticas Regulares.
 
-***
-
 ### **11/10**
 * Estudo de métodos para a utilização dinâmica entre GR e GLC.
 
@@ -55,8 +53,16 @@
 ***
 
 ### **13/10**
-* Finalização do Projeto da Interface (GUIGenie)
+* Finalização do Projeto da Interface de GR e GLC (GUIGenie).
 * Upload de Documentos/arquivos/datas para o GitHub.
+
+***
+
+### **14/10**
+* Início dos estudos sobre ER (regex).
+* Interface: Início do projeto da interface de ER.
+* Interface: Elaboração / finalização da interface de ER.
+* Teórico: Início da elaboração dos casos de uso sobre ER.
 
 ***
 
@@ -65,6 +71,7 @@
 ![>> Interface: Seleção por Linha de Comando <<](https://cdn.discordapp.com/attachments/758087446700490872/765725494531326012/Linha_de_Comando.png)
 ![>> GR <<](https://cdn.discordapp.com/attachments/758087446700490872/765725515323408384/GR.png)
 ![>> GLC <<](https://cdn.discordapp.com/attachments/758087446700490872/765725538152742982/GLC.png)
+![>> ER <<](https://cdn.discordapp.com/attachments/758087446700490872/766128110772944916/ER.png)
 
 
-**Última atualização:** 13/10/2020 por **Itiberê Gonçalves Silva Filho** - SM Sprint 02
+**Última atualização:** 14/10/2020 por **Itiberê Gonçalves Silva Filho** - SM Sprint 02

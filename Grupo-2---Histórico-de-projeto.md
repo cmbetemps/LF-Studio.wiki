@@ -173,3 +173,11 @@
 ![Tela de execução da MT](https://github.com/andrelisen/layoutLFStudio/blob/main/tela3.png)
 ***
 ***
+**SPRINT 02** 
+> - Período 08/outubro a 21/outubro
+> - Scrum Master: Mateus
+***
+🕛 Reunião 15/outubro/2020
+* Divisão de tarefas
+> - Desenvolver as telas: _Andrelise, Marco_
+> - Validar as entradas: _Jonny e Thiago_

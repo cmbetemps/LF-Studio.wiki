@@ -79,3 +79,32 @@ Tópicos discutidos:
 
 - Foi dado inicio ao desenvolvimento da tela inicial
 
+Resultados da sprint:
+
+- Foi desenvolvida a tela inicial, porém como não obteve aceitação da turma, seu protótipo precisou de revisão
+
+- A sprint foi complicada para todo o grupo, então não houveram muitas reuniões ou avanços, postergando estes para a próxima sprint
+
+***
+
+Diário sprint 3
+
+Dia 24/10/2020
+participantes: Maria Elizabeth, Thiago Mendes, Ignácio, Michel, Éric Rosso, Kelvin Clovis
+
+18:00 - 20:20
+
+Tópicos discutidos:
+
+- Definição das telas a serem implementadas
+
+- Definição de um tamanho para as interfaces desenvolvidas em java (500x500)
+
+- Definição das fontes utilizadas para a interface (Comic sans)
+
+- Divisão de duplas para implementação dos protótipos de classe
+	Duplas definidas: Thiago, Kelvin | Eric, Maria Elizabeth | Ignácio e Michel
+
+
+
+

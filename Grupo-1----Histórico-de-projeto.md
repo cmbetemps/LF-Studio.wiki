@@ -1,6 +1,25 @@
 ### Grupo 1 - Histórico de projeto
 
 ***
+Ferramentas utilizadas até o momento:
+
+GitHub: https://github.com/cmbetemps/LF-Studio
+Versionamento de código, repositório e etc.
+
+Discord: https://discord.com/
+Programa utilizado para realizar as reuniões do grupo
+
+Netbeans: https://netbeans.apache.org/
+IDE utilizada para o desenvolvimento das interfaces, assim como para a programação de forma geral
+
+LucidChart: https://www.lucidchart.com/pages/pt
+Ferramenta utilizada para desenvolver diagramas UML
+
+Figma: https://www.figma.com/file/hR0dEoFjY1vc68eHlcZ3H9/Engenharia-de-Software---LF-STUDIO?node-id=0%3A1
+Ferramenta utilizada para desenvolver os protótipos de cada uma das telas
+
+
+***
 - Diário Sprint 1
 
 Reunião 24/09

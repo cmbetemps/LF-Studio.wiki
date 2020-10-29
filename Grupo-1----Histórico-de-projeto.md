@@ -18,6 +18,9 @@ Ferramenta utilizada para desenvolver diagramas UML
 Figma: https://www.figma.com/file/hR0dEoFjY1vc68eHlcZ3H9/Engenharia-de-Software---LF-STUDIO?node-id=0%3A1
 Ferramenta utilizada para desenvolver os protótipos de cada uma das telas
 
+Visual Paradigm: https://www.visual-paradigm.com/
+Ferramenta utilizada para desenvolver os diagramas de casos de uso
+
 
 ***
 - Diário Sprint 1

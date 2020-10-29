@@ -109,10 +109,10 @@ Resultados da sprint:
 
 ***
 
-Diário sprint 3
+Diário Sprint 3
 
 Dia 24/10/2020
-participantes: Maria Elizabeth, Thiago Mendes, Ignácio, Michel, Éric Rosso, Kelvin Clovis
+Participantes: Maria Elizabeth, Thiago Mendes, Ignácio, Michel, Éric Rosso, Kelvin Clovis
 
 18:00 - 20:20
 
@@ -127,6 +127,13 @@ Tópicos discutidos:
 - Divisão de duplas para implementação dos protótipos de classe
 	Duplas definidas: Thiago, Kelvin | Eric, Maria Elizabeth | Ignácio e Michel
 
+Dia 28/10/2020
+Participantes: Thiago Mendes, Ignácio Pinheiro, Michel Almeida, Kelvin Clovis, Éric Rosso, Maria Elizabeth
 
+21:00 - 00:00
+
+- Foi feita a avaliação das telas produzidas
+- Padronização das telas (Fontes, tamanho, posicionamento e etc)
+- Foi realizado o merge das telas produzidas em uma versão "funcional" da qual possibilita a mudança entre telas
 
 

@@ -135,5 +135,5 @@ Participantes: Thiago Mendes, Ignácio Pinheiro, Michel Almeida, Kelvin Clovis, 
 - Foi feita a avaliação das telas produzidas
 - Padronização das telas (Fontes, tamanho, posicionamento e etc)
 - Foi realizado o merge das telas produzidas em uma versão "funcional" da qual possibilita a mudança entre telas
-
+- Separação da aplicação no padrão de arquitetura MVC
 

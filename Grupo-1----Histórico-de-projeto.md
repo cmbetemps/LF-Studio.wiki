@@ -137,3 +137,20 @@ Participantes: Thiago Mendes, Ignácio Pinheiro, Michel Almeida, Kelvin Clovis, 
 - Foi realizado o merge das telas produzidas em uma versão "funcional" da qual possibilita a mudança entre telas
 - Separação da aplicação no padrão de arquitetura MVC
 
+***
+
+Diário Sprint 4
+
+Dia 07/11/2020 Participantes: Éric Rosso, Ignácio Garcia, Kelvin Clovis Montoli, Maria Elizabeth Barcena, Michel Almeida, Thiago Mendes
+
+18:00 – 19:30
+
+Tópicos discutidos:
+
+Interatividade das telas
+
+Reconfiguração das tabelas
+
+Implementação do construtor (e possivelmente a função) nas telas
+
+Divisão e não redefinição de duplas para implementação de construtores das classes. Duplas definidas: Thiago, Kelvin | Eric, Maria Elizabeth | Ignácio e Michel

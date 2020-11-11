@@ -137,6 +137,10 @@ Participantes: Thiago Mendes, Ignácio Pinheiro, Michel Almeida, Kelvin Clovis, 
 - Foi realizado o merge das telas produzidas em uma versão "funcional" da qual possibilita a mudança entre telas
 - Separação da aplicação no padrão de arquitetura MVC
 
+Resultados da Sprint 3:
+- Produção e ajuste das telas desenvolvidas
+- Integração das telas desenvolvidas ao LF-Studio
+
 ***
 
 Diário Sprint 4

@@ -105,12 +105,12 @@
 
 ***
 
-**Última atualização:** 15/10/2020 por **Itiberê Gonçalves Silva Filho** - SM Sprint 02
+**Atualização:** 15/10/2020 por **Itiberê Gonçalves Silva Filho** - SM Sprint 02
 
 ***
 
 ### **11/11**
-** Discussões: **
+**Discussões:**
 * Proposta modelo de implementação.
 * Divisão de tarefas por tópicos: ER, GR, GLC.
 * Solução para problema: abrir documento json, e enviar conteúdo para o formulário.

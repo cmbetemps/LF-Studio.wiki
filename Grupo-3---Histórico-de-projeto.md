@@ -110,13 +110,13 @@
 ***
 
 ### **11/11**
-** Discussões:
+** Discussões: **
 * Proposta modelo de implementação.
 * Divisão de tarefas por tópicos: ER, GR, GLC.
 * Solução para problema: abrir documento json, e enviar conteúdo para o formulário.
 * Protótipo integrado ao protótipo Grupo-01.
 * Correção regras de negócio de GLC.
-* Diagrama proposta uso dos pacotes:
+* Diagrama proposta uso de pacotes:
 
 ![>> Diagrama pacotes <<](https://media.discordapp.net/attachments/775837815727587414/776214484037271572/diagrama_pacotes.png)
 

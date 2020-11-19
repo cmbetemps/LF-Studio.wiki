@@ -106,3 +106,20 @@
 ***
 
 **Última atualização:** 15/10/2020 por **Itiberê Gonçalves Silva Filho** - SM Sprint 02
+
+***
+
+### **11/11**
+** Discussões:
+* Proposta modelo de implementação.
+* Divisão de tarefas por tópicos: ER, GR, GLC.
+* Solução para problema: abrir documento json, e enviar conteúdo para o formulário.
+* Protótipo integrado ao protótipo Grupo-01.
+* Correção regras de negócio de GLC.
+* Diagrama proposta uso dos pacotes:
+
+![>> Diagrama pacotes <<](https://media.discordapp.net/attachments/775837815727587414/776214484037271572/diagrama_pacotes.png)
+
+**Última atualização:** 18/11/2020 por **Oesley Rodrigues Machado** - SM Sprint 04
+
+***

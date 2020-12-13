@@ -167,13 +167,13 @@ Participantes: Kelvin Clovis, Ignacio Piñero, Thiago Porto, Maria Elizabeth, Mi
 
 Tópicos Discutidos:
 - Configurar a janela externa para a customizada
-- Ícone de ajuda
-- Ajustar o tamanho horizontal da tela
+- Textos de ajuda
+- Ajustar o tamanho da tela
 - Padronizar a fonte(acoplar o pacote da fonte com o código)
 - Auto completar as vírgulas do alfabeto
 - Arrumar as siglas
 - Salvar um autômato em json
-- JTable redimensionável ai clique
+- JTable redimensionável ao clique
 - Checagem se o que foi definido em "estados" está contido em estado inicial e final
  
 

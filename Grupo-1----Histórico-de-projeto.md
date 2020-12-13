@@ -157,3 +157,24 @@ Tópicos Discutidos:
 - Atualização da "To-do" list do github
 - Utilização do Overleaf para o desenvolvimento do projeto de pesquisa da disciplina
 - Encaminhamentos referentes ao projeto de pesquisa
+
+***
+Diário Sprint 7
+
+Dia 12/12/2020
+18:00-22:30
+Participantes: Kelvin Clovis, Ignacio Piñero, Thiago Porto, Maria Elizabeth, Michel Almeida e Eric Rosso 
+
+Tópicos Discutidos:
+- Configurar a janela externa para a customizada
+- Ícone de ajuda
+- Ajustar o tamanho horizontal da tela
+- Padronizar a fonte(acoplar o pacote da fonte com o código)
+- Auto completar as vírgulas do alfabeto
+- Arrumar as siglas
+- Salvar um autômato em json
+- JTable redimensionável ai clique
+- Checagem se o que foi definido em "estados" está contido em estado inicial e final
+ 
+
+

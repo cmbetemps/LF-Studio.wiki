@@ -233,3 +233,7 @@ A sua representação formalmente é dada através de uma Máquina de Estados co
 > - Validar as entradas: _Jonny e Thiago_
 
 ***
+Referências:
+* Máquina de Turing. https://www.ufrgs.br/alanturingbrasil2012/Maquina_de_Turing.pdf
+* LEWIS, Harry R., PAPADIMITRIOU, Christos H. Elements of the Theory of Computation. 2nd. Ed.
+Prentice Hall, 1999.

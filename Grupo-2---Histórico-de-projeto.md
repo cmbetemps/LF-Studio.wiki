@@ -1,7 +1,9 @@
 - Repositório utilizado como base para as codificações do grupo: https://github.com/andrelisen/LFStudio-MT
     - Decidimos utilizar um repositório extra para a codificação para termos um melhor controle do versionamento do nosso código. Ao final, integramos o nosso repositório ao repositório oficial do Projeto.
-***
-
+- A comunicação do grupo se deu por intermédio de reuniões semanalmente e também em momentos necessários realizamos reuniões extras. As plataformas utilizadas para esta finalidade foram:
+    - Discord;
+    - Google Meet;
+    - WhatsApp.
 
 **SPRINT 01** 
 > - Período 23/setembro a 07/outubro

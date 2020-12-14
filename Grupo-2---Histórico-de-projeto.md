@@ -232,7 +232,6 @@ Diagrama de casos de uso:
 > - Scrum Master: Mateus
 ***
 🕛 Reunião 15/outubro/2020
-* Divisão de tarefas
 > - Desenvolver as telas: _Andrelise, Marco_
 > - Validar as entradas: _Mateus e Thiago_
 
@@ -240,48 +239,10 @@ Diagrama de casos de uso:
 
 ***
 
-**SPRINT 03** 
-> - Período 21/outubro a 04/novembro
-> - Scrum Master: Thiago
-***
-🕛 Reunião 23/outubro/2020
-* Divisão de tarefas
-
-***
-
-**SPRINT 03** 
-> - Período 21/outubro a 04/novembro
-> - Scrum Master: Thiago
-***
-🕛 Reunião 23/outubro/2020
-* Divisão de tarefas
-
-***
-
-**SPRINT 03** 
-> - Período 21/outubro a 04/novembro
-> - Scrum Master: Thiago
-***
-🕛 Reunião 23/outubro/2020
-* Divisão de tarefas
-
-***
-
-**SPRINT 03** 
-> - Período 21/outubro a 04/novembro
-> - Scrum Master: Thiago
-***
-🕛 Reunião 23/outubro/2020
-* Divisão de tarefas
-
-***
-
-**SPRINT 07** 
-> - Período 21/outubro a 04/novembro
-> - Scrum Master: Mateus
-***
-🕛 Reunião 04/outubro/2020
-* Divisão de tarefas
+sprint 03 = thiago 21/10 - 04/11
+sprint 04 = mateus 04/11 - 18/11
+sprint 05 = marco 18/11 - 02/12
+sprint 06 = mateus 02/12 - 14/12
 
 ***
 

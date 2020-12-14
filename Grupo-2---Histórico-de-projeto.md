@@ -408,8 +408,12 @@ Feedback da Sprint:
 
 ✅ Mensagens aos usuários 
 
-
-
+* Alerta de valores inválidos na configuração da MT
+[IMG]
+* Alerta de palavra reconhecida
+[IMG]
+* Alerta de palavra não reconhecida
+[IMG]
 ✅ Organização da wiki
 
 

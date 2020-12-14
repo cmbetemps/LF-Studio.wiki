@@ -49,8 +49,10 @@ A sua representação formalmente é dada através de uma Máquina de Estados co
     - WhatsApp.
 
 **Sprint 01** 
+
 🕛 Período 23/setembro a 07/outubro
 * Scrum Master: Andrelise
+
 ***
 💬 Reunião 01/outubro/2020
 * Divisão de tarefas
@@ -223,15 +225,19 @@ Diagrama de casos de uso:
 * Criação do diagrama de casos de uso
 
 * Criação da tela de execução da Máquina de Turing
+
 ![Tela de execução da MT](https://github.com/andrelisen/layoutLFStudio/blob/main/tela3.png)
 ***
 
+
 **Sprint 02** 
+
 🕛 Período 08/outubro a 21/outubro
 * Scrum Master: Mateus
 ***
 💬 Reunião principal da Sprint = 15/outubro/2020
 Tarefas a serem desenvolvidas:
+
 - Configuração do ambiente de desenvolvimento
 - Forma de organização dos _packages_ do projeto
 - Início da codificação das telas
@@ -239,20 +245,29 @@ Tarefas a serem desenvolvidas:
 - Planejamento de como seria a maneira de dispor os elementos na tela e quais tipos seriam utilizados
 
 Feedback da Sprint:
+
 ❌ Problema com a IDE do Netbeans
+
 ❌ Incompatibilidade de versões do OpenJDK entre os membros do grupo
+
 ✅ Organização dos _packages_
+
 ✅ Início da codificação das telas
+
 ✅ Divisão em duplas: Andrelise e Marco, Mateus e Thiago
+
 ***
 
 **Sprint 03** 
+
 🕛 Período 21/outubro a 04/novembro
+
 * Scrum Master: Thiago
 ***
 💬 Reunião principal da Sprint = 23/outubro/2020
 
 Tarefas a serem desenvolvidas:
+
 - Pensar em como manter o versionamento e as telas não se auto-modificarem ao serem codificadas em telas diferentes
 - Conclusão da tela de configuração e execução inserindo ícones aos botões e símbolos de representação formal da Máquina de Turing na tela de configuração
 - Teste de coleta dos dados das entradas inseridas através da tela de configuração da Máquina de Turing
@@ -261,44 +276,65 @@ Tarefas a serem desenvolvidas:
 - Troca entre as páginas configuração e execução sem validação
 
 Feedback da Sprint:
+
 ❌ Problema com o dimensionamento da tela seguiu causando problemas, ao abrir em máquinas diferentes a tela ficava da seguinte maneira 
+
 
 ![Problema de dimensionamento](https://github.com/cmbetemps/LF-Studio/blob/Grupo-02/Imagens/problema1.jpeg)
 
+
 ❌ Utilizar JTextField resultaria em mais retralho na inserção das funções de transições
+
    ✅ Portanto, trocamos por uma tabela a representação das funções
+
 ✅ Criação de uma nova pasta dentro do Projeto que contém o backend da MT
+
 ✅ Testes concluídos de inserção de configurações
+
 ✅ Troca entre as páginas configuração e execução sem validação
+
 ***
 
 **Sprint 04** 
+
 🕛 Período 04/novembro a 18/11
+
 * Scrum Master: Mateus
 ***
 💬 Reunião principal da Sprint = 06/novembro/2020
 
 Tarefas a serem desenvolvidas:
+
 - Telas funcionando sem problemas de redimensionamento errôneo entre máquinas diferentes
 - Testes de integração do backend com o frontend
 - Validação da tela de configuração para que não ocorra a transição da página sem que tenha dados válidos 
 - Decisão de salvar a configuração da Máquina de Turing mesmo que seja apenas para execução
 
 Feedback da Sprint:
+
 ❌ Problema interno de comunicação que já foi resolvido
+
 ✅ Telas básicas concluídas
+
 ✅ Testes de integração funcionando
+
 ✅ Validação de entradas da tela de configuração
+
 ✅ Salvar a configuração da MT
+
 ***
 
 **Sprint 05** 
+
 🕛 Período 18/novembro a 02/dezembro
+
 * Scrum Master: Marco
+
 ***
 💬 Reunião principal da Sprint = 20/novembro/2020
 
 Tarefas a serem desenvolvidas:
+
 - Teste de funcionamento da execução da Máquina de Turing
 - Importar a Máquina de Turing 
 - Retorno da execução da Máquina de Turing
@@ -308,22 +344,31 @@ Tarefas a serem desenvolvidas:
 - Exclusão da maneira de representação da entrada
 
 Feedback da Sprint:
+
 ✅ Teste de execução da MT 
+
 ✅ Codificação para importação da MT
+
 ✅ Inserção das funções de transições do arquivo na tabela da tela de execução
+
 ✅ Execução completa 
+
 ✅ Validação de entradas
+
 ✅ Exclusão dos inputs que conteriam a palavra como representação da fita
 
 ***
 
 **Sprint 06** 
+
 🕛 Período 02/dezembro a 14/dezembro
+
 * Scrum Master: Mateus
 ***
 💬 Reunião principal da Sprint = 03/dezembro/2020
 
 Tarefas a serem desenvolvidas:
+
 - Migração do layout para o que possui o menu 
 - Emissão de mensagens para o usuário de dados faltantes na configuração da MT, palavra reconhecida e palavra não reconhecida
 - Execução passo a passo
@@ -334,18 +379,29 @@ Tarefas a serem desenvolvidas:
 - Organização da wiki
 
 Feedback da Sprint:
+
 ✅ Migração do layout
+
    ❌ Como a nossa tela anteriormente era maior, tivemos que deletar os ícones da tela de configuração
 
+
 ![Tela 1](https://github.com/cmbetemps/LF-Studio/blob/Grupo-02/Imagens/atualizacaoLayout2.jpeg)
+
 ![Tela 2](https://github.com/cmbetemps/LF-Studio/blob/Grupo-02/Imagens/atualizacaoLayout1.jpeg)
 
+
 ✅ Funcionalidade de execução passo a passo
+
 ✅ Teste de execução passo a passo
+
 ✅ Teste de usabilidade
+
 ✅ Funcionalidade de importar e reconfigurar a MT
+
 ✅ Opção de limpeza
+
 ✅ Organização da wiki
+
 
 ***
 ***
@@ -353,4 +409,4 @@ Feedback da Sprint:
 Referências:
 * Máquina de Turing. https://www.ufrgs.br/alanturingbrasil2012/Maquina_de_Turing.pdf
 * LEWIS, Harry R., PAPADIMITRIOU, Christos H. Elements of the Theory of Computation. 2nd. Ed.
-Prentice Hall, 1999.✅
+Prentice Hall, 1999.

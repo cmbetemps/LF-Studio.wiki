@@ -124,7 +124,7 @@ A sua representação formalmente é dada através de uma Máquina de Estados co
 
 > 1. No menu inicial do software LF-Studio o usuário irá escolher a opção máquina de Turing.
 > 2. Na próxima tela, o usuário clica no botão “Importar Máquina”.
-> 3. Será aberta uma tela do sistema operacional onde o usuário deve escolher o arquivo da máquina de Turing em formato JSON;
+> 3. Será aberta uma tela do sistema operacional onde o usuário deve escolher o arquivo da máquina de Turing;
 > 4. O usuário será redirecionado onde seus dados estão carregados e os campos estão preenchidos.
 > 5. O caso de uso está finalizado.
 
@@ -144,7 +144,7 @@ A sua representação formalmente é dada através de uma Máquina de Estados co
 
 > **Pós-condição:**
 > 	
-> Com a finalização do sistema, devem ser mostradas funções de transições da Máquina de Turing, e podendo salvar, gerando assim, um arquivo formato JSON.
+> Com a finalização do sistema, devem ser mostradas funções de transições da Máquina de Turing, e podendo salvar, gerando assim, um novo arquivo.
 
 > **Fluxo de tarefas:**
 
@@ -159,7 +159,7 @@ A sua representação formalmente é dada através de uma Máquina de Estados co
 
 >**Descrição:**
 
-> O usuário irá carregar um arquivo no formato JSON, contendo as configurações de uma Máquina de Turing salva.
+> O usuário irá carregar um arquivo, contendo as configurações de uma Máquina de Turing salva.
 
 >**Atores envolvidos:**
 

@@ -207,6 +207,9 @@ A sua representação formalmente é dada através de uma Máquina de Estados co
 > 4. Após a validação de cada linha, será emitido um sinal ao lado, se verde está em execução, se vermelho a execução parou no referido estado atual.
 > 5. O caso de uso está finalizado quando a fila ser totalmente preenchida por símbolos vazios ou quando parar em um estado de parada válido.
 
+Diagrama de casos de uso:
+![Casos de uso 01](https://github.com/cmbetemps/LF-Studio/blob/Grupo-02/Imagens/DiagramaCasosUso1.png)
+
 ***
 
 * Criação do protótipo da tela inicial da Máquina de Turing, configuração da Máquina de Turing
@@ -223,6 +226,7 @@ A sua representação formalmente é dada através de uma Máquina de Estados co
 ![Tela de execução da MT](https://github.com/andrelisen/layoutLFStudio/blob/main/tela3.png)
 ***
 ***
+
 **SPRINT 02** 
 > - Período 08/outubro a 21/outubro
 > - Scrum Master: Mateus
@@ -230,9 +234,57 @@ A sua representação formalmente é dada através de uma Máquina de Estados co
 🕛 Reunião 15/outubro/2020
 * Divisão de tarefas
 > - Desenvolver as telas: _Andrelise, Marco_
-> - Validar as entradas: _Jonny e Thiago_
+> - Validar as entradas: _Mateus e Thiago_
+
+- Encontramos dificuldades com a IDE do Netbeans o que resultou em um atraso no cronograma.
 
 ***
+
+**SPRINT 03** 
+> - Período 21/outubro a 04/novembro
+> - Scrum Master: Thiago
+***
+🕛 Reunião 23/outubro/2020
+* Divisão de tarefas
+
+***
+
+**SPRINT 03** 
+> - Período 21/outubro a 04/novembro
+> - Scrum Master: Thiago
+***
+🕛 Reunião 23/outubro/2020
+* Divisão de tarefas
+
+***
+
+**SPRINT 03** 
+> - Período 21/outubro a 04/novembro
+> - Scrum Master: Thiago
+***
+🕛 Reunião 23/outubro/2020
+* Divisão de tarefas
+
+***
+
+**SPRINT 03** 
+> - Período 21/outubro a 04/novembro
+> - Scrum Master: Thiago
+***
+🕛 Reunião 23/outubro/2020
+* Divisão de tarefas
+
+***
+
+**SPRINT 07** 
+> - Período 21/outubro a 04/novembro
+> - Scrum Master: Mateus
+***
+🕛 Reunião 04/outubro/2020
+* Divisão de tarefas
+
+***
+
 Referências:
 * Máquina de Turing. https://www.ufrgs.br/alanturingbrasil2012/Maquina_de_Turing.pdf
 * LEWIS, Harry R., PAPADIMITRIOU, Christos H. Elements of the Theory of Computation. 2nd. Ed.

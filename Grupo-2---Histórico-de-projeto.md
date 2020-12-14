@@ -1,5 +1,5 @@
-> - Repositório utilizado como base para as codificações do grupo: https://github.com/andrelisen/LFStudio-MT
-> Decidimos utilizar um repositório extra para a codificação para termos um melhor controle do versionamento do nosso código. Ao final, integramos o nosso repositório ao repositório oficial do Projeto.
+- Repositório utilizado como base para as codificações do grupo: https://github.com/andrelisen/LFStudio-MT
+    - Decidimos utilizar um repositório extra para a codificação para termos um melhor controle do versionamento do nosso código. Ao final, integramos o nosso repositório ao repositório oficial do Projeto.
 ***
 
 

@@ -239,6 +239,7 @@ Diagrama de casos de uso:
 
 ***
 💬 Reunião principal da Sprint = 15/outubro/2020
+
 Tarefas a serem desenvolvidas:
 
 - Configuração do ambiente de desenvolvimento

@@ -1,5 +1,39 @@
 ## Grupo 02 - Máquinas de Turing
 
+| 👥 INTEGRANTES  |
+|----------------|
+| Andrelise N. L. Pinheiro |
+| Marco A. J. Ticona |
+| Mateus O. Soares |
+| Thiago F. Leal |
+
+Primeiramente, precisamos entender:
+*  O que é uma Máquina de Turing?
+*  Como ela é representada?
+*  Para qual finalidade ela serve?
+
+Portanto, inicialmente iremos responder aos questionamentos anteriores que serviram como base para o desenvolvimento da aplicação.
+
+Historicamente as Máquinas de Turing são dispositivos imaginários que foram criados com base na Teoria de Alan Mathison Turing. As Máquinas de Turing foram utilizadas como base para fundamentar a ciência da computação moderna e a computabilidade. A Teoria de Turing foi publicada primeiramente em 1936 no artigo intitulado: _"On Computable Numbers, with an Application on the Entscheidungsproblem"_, este artigo foi criado e publicado como resposta para o Problema da Decisão de Hilbert.
+
+Turing não implementou fisicamente a Máquina de Turing, mas demonstrou e provou matematicamente o processo computacional. Ele criou um dispositivo lógico chamado por ele de _automatic machine_ capaz de *ler, escrever e apagar símbolos binários* em uma fita de comprimento ilimitado e dividida por quadrados de mesmo tamanho. Composta também por uma cabeça de leitura/escrita capaz de se movimentar em qualquer direção da fita, um quadrado por vez; e uma unidade de controle que interpreta uma lista de instruções simples, movendo‐se para
+a direita ou esquerda. A regra executada determina o que se convencionou chamar de estado da máquina. 
+
+[COLOCAR IMAGEM DA REPRESENTAÇÃO DA ESTRUTURA DA MÁQUINA DE TURING]
+
+   Há uma infinidade de possíveis Máquinas de Turing cada uma podendo ter um método, ou algoritmo específico. Turing ainda apontou que cada algoritmo formalizado como um *conjunto finito de instruções* bem definidas poderia ser interpretado e executado por um processo mecânico. 
+   Formalmente uma Máquina de Turing pode ser definida como sendo uma tupla _M=(K, Σ, δ, s, H, U)_, onde:
+* _K_ é um conjunto finito de estados,
+* _Σ_ é um alfabeto,
+* _s ∈ K_ é o estado inicial,
+* _H ⊂ K_ é o conjunto de estados de parada,
+* _δ_: _(K-H) x Σ ➙ K x Σ x {←, ↓ ,→}_ é a função de transição de estados,
+* _U ∈ Σ_: é o símbolo branco.
+
+A sua representação pode ser dada através de uma Máquina de Estados como mostra a seguir:
+
+[FOTO DA MT REPRESENTADA POR UMA MÁQUINA DE ESTADOS]
+
 #### Como foi a organização de codificação e comunicação do grupo?
 
 - Repositório utilizado para o versionamento das codificações do grupo: https://github.com/andrelisen/LFStudio-MT

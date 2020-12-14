@@ -19,7 +19,7 @@ Historicamente as Máquinas de Turing são dispositivos imaginários que foram c
 Turing não implementou fisicamente a Máquina de Turing, mas demonstrou e provou matematicamente o processo computacional. Ele criou um dispositivo lógico chamado por ele de _automatic machine_ capaz de *ler, escrever e apagar símbolos binários* em uma fita de comprimento ilimitado e dividida por quadrados de mesmo tamanho. Composta também por uma cabeça de leitura/escrita capaz de se movimentar em qualquer direção da fita, um quadrado por vez; e uma unidade de controle que interpreta uma lista de instruções simples, movendo‐se para
 a direita ou esquerda. A regra executada determina o que se convencionou chamar de estado da máquina. 
 
-[COLOCAR IMAGEM DA REPRESENTAÇÃO DA ESTRUTURA DA MÁQUINA DE TURING]
+![Representação de uma Máquina de Turing](https://github.com/cmbetemps/LF-Studio/blob/Grupo-02/Imagens/representacaoMT.png)
 
    Há uma infinidade de possíveis Máquinas de Turing cada uma podendo ter um método, ou algoritmo específico. Turing ainda apontou que cada algoritmo formalizado como um *conjunto finito de instruções* bem definidas poderia ser interpretado e executado por um processo mecânico. 
    Formalmente uma Máquina de Turing pode ser definida como sendo uma tupla _M=(K, Σ, δ, s, H, U)_, onde:
@@ -30,9 +30,14 @@ a direita ou esquerda. A regra executada determina o que se convencionou chamar 
 * _δ_: _(K-H) x Σ ➙ K x Σ x {←, ↓ ,→}_ é a função de transição de estados,
 * _U ∈ Σ_: é o símbolo branco.
 
-A sua representação pode ser dada através de uma Máquina de Estados como mostra a seguir:
+A sua representação formalmente é dada através de uma Máquina de Estados como mostra a seguir:
 
-[FOTO DA MT REPRESENTADA POR UMA MÁQUINA DE ESTADOS]
+![Representação formalmente utilizando Máquina de Estados](https://github.com/cmbetemps/LF-Studio/blob/Grupo-02/Imagens/RepresentacaoMaqEstados.png)
+
+***
+
+***
+
 
 #### Como foi a organização de codificação e comunicação do grupo?
 
@@ -226,3 +231,5 @@ A sua representação pode ser dada através de uma Máquina de Estados como mos
 * Divisão de tarefas
 > - Desenvolver as telas: _Andrelise, Marco_
 > - Validar as entradas: _Jonny e Thiago_
+
+***

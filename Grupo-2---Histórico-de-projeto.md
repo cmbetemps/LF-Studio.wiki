@@ -414,6 +414,7 @@ Feedback da Sprint:
 [IMG]
 * Alerta de palavra não reconhecida
 [IMG]
+
 ✅ Organização da wiki
 
 

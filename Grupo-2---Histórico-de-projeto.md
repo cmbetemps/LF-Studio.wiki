@@ -51,7 +51,8 @@ A sua representação formalmente é dada através de uma Máquina de Estados co
 **Sprint 01** 
 
 🕛 Período 23/setembro a 07/outubro
-* Scrum Master: Andrelise
+
+🏆 Scrum Master: Andrelise
 
 ***
 💬 Reunião 01/outubro/2020
@@ -233,7 +234,9 @@ Diagrama de casos de uso:
 **Sprint 02** 
 
 🕛 Período 08/outubro a 21/outubro
-* Scrum Master: Mateus
+
+🏆 Scrum Master: Mateus
+
 ***
 💬 Reunião principal da Sprint = 15/outubro/2020
 Tarefas a serem desenvolvidas:
@@ -262,7 +265,8 @@ Feedback da Sprint:
 
 🕛 Período 21/outubro a 04/novembro
 
-* Scrum Master: Thiago
+🏆 Scrum Master: Thiago
+
 ***
 💬 Reunião principal da Sprint = 23/outubro/2020
 
@@ -299,7 +303,8 @@ Feedback da Sprint:
 
 🕛 Período 04/novembro a 18/11
 
-* Scrum Master: Mateus
+🏆 Scrum Master: Mateus
+
 ***
 💬 Reunião principal da Sprint = 06/novembro/2020
 
@@ -328,7 +333,7 @@ Feedback da Sprint:
 
 🕛 Período 18/novembro a 02/dezembro
 
-* Scrum Master: Marco
+🏆 Scrum Master: Marco
 
 ***
 💬 Reunião principal da Sprint = 20/novembro/2020
@@ -363,7 +368,8 @@ Feedback da Sprint:
 
 🕛 Período 02/dezembro a 14/dezembro
 
-* Scrum Master: Mateus
+🏆 Scrum Master: Mateus
+
 ***
 💬 Reunião principal da Sprint = 03/dezembro/2020
 

@@ -385,7 +385,7 @@ Feedback da Sprint:
    ❌ Como a nossa tela anteriormente era maior, tivemos que deletar os ícones da tela de configuração
 
 
-![Tela 1](https://github.com/cmbetemps/LF-Studio/blob/Grupo-02/Imagens/atualizacaoLayout2.jpeg)
+![Tela 1](https://github.com/cmbetemps/LF-Studio/blob/Grupo-02/Imagens/AtualizacaoLayout2.jpeg)
 
 ![Tela 2](https://github.com/cmbetemps/LF-Studio/blob/Grupo-02/Imagens/atualizacaoLayout1.jpeg)
 

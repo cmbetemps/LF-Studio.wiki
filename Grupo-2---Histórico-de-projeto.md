@@ -409,11 +409,16 @@ Feedback da Sprint:
 ✅ Mensagens aos usuários 
 
 * Alerta de valores inválidos na configuração da MT
-[IMG]
-* Alerta de palavra reconhecida
-[IMG]
+
+![Mensagem de erro](https://github.com/cmbetemps/LF-Studio/blob/Grupo-02/Imagens/mensagemErro.jpeg)
+
 * Alerta de palavra não reconhecida
-[IMG]
+
+![Mensagem de palavra não reconhecida](https://github.com/cmbetemps/LF-Studio/blob/Grupo-02/Imagens/mensagemPalavraNReconhecida.jpeg)
+
+* Alerta de palavra reconhecida
+
+![Mensagem de palavra reconhecida ](https://github.com/cmbetemps/LF-Studio/blob/Grupo-02/Imagens/mensagemPalavraReconhecida.jpeg)
 
 ✅ Organização da wiki
 
